@@ -1,5 +1,5 @@
 asgiref==3.11.1
-Django==5.2.1
+Django==5.2.20
 django-ckeditor==6.7.3
 django-js-asset==3.1.2
 django-rest-framework==0.1.0
